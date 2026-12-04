@@ -1,0 +1,6 @@
+{
+  "name": "QualiMetric — QA/QC Reject & Yield Analytics",
+  "description": "Dashboard analisis QA/QC profesional untuk evaluasi jumlah reject, jenis reject, reject %, yield %, statistik deskriptif, kesimpulan otomatis ISO 9001/Six Sigma, serta ekspor laporan PDF dan Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
